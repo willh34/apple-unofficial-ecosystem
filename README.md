@@ -1,4 +1,4 @@
-<h1 align="center">🍏 Awesome Unofficial Apple Ecosystem 🍏</h1>
+<h1 align="center">🍏 Unofficial Apple Ecosystem 🍏</h1>
 
 <p align="center">
   <strong>A curated list of reverse-engineered Apple apps, protocols, libraries, and research projects.</strong>
@@ -29,10 +29,10 @@ Projects are additionally tagged by their architecture.
 | Tag | Description |
 |:-:|-|
 | `DC` | **Direct Connection**: Native protocol implementation. Connects directly to Apple's servers without needing Apple hardware. |
-| `Relay` | **Relay**: Requires an intermediate Apple device (usually a Mac) running server software to bridge the connection. |
+| `Relay` | **Relay**: Requires an intermediate Apple device (usually a Mac) running server software to bridge the connection to apple servers. |
 | `Bridge`| **Bridge**: Connects Apple protocols to third-party platforms (e.g., Matrix, non-Apple smart home networks). |
-| `App` | **Application**: A ready-to-use, end-user graphical application. |
-| `Lib` | **Library**: A framework, API wrapper, or daemon meant for developers. |
+| `App` | **Application**: A ready-to-use application. |
+| `Lib` | **Library**: A framework or API wrappermeant for developers. |
 | `PoC` | **Proof of Concept**: Research-grade tools and academic demonstrations. |
 | `FOSS`| Free & Open Source Software. |
 
