@@ -52,8 +52,8 @@ Projects are additionally tagged by their architecture.
 
 ## 💬 iMessage & APNs https://www.sunbirdapp.com/
 - [🟢 BlueBubbles](https://github.com/BlueBubblesApp/bluebubbles-app) `Relay` `App` `FOSS` - Highly polished cross-platform client and server (Android, Windows, Web) using private macOS API hooks for features like typing indicators, tapbacks, and effects.
-- [🟢 OpenBubbles](https://github.com/OpenBubbles/openbubbles-app) `DC` `App` `FOSS` - A cross-platform messaging ecosystem aimed at bringing Apple platform services to Android and Desktop (Relay required for registering phone number)
-- [🟡 Sunbird](https://www.sunbirdapp.com/) `Relay` `DC` `App` - Brings iMessage to Android - similar to Beeper with imeessage-rustpush (you're probably better off with that route, it's more stable, has more features, and free)
+- [🟢 OpenBubbles](https://github.com/OpenBubbles/openbubbles-app) `Relay` `DC` `App` `FOSS` - A cross-platform messaging ecosystem aimed at bringing Apple platform services to Android and Desktop (Relay required for registering phone number)
+- [🟡 Sunbird](https://www.sunbirdapp.com/) `DC` `App` - Brings iMessage to Android - similar to Beeper with imeessage-rustpush (you're probably better off with that route, it's more stable, has more features, and free)
 - [🔴 AirMessage](https://github.com/airmessage/airmessage-android) `Relay` `App` `FOSS` - Old Android and Web client. Less reliant on private APIs than BlueBubbles, resulted in high stability but fewer bleeding-edge features.
 - [🟢 mautrix-imessage-rustpush](https://github.com/lrhodin/imessage) `DC` `Bridge` `FOSS` - Fork of the Matrix-iMessage bridge that uses RustPush so it works without a relay.
 - [🟢 mautrix-imessage](https://github.com/mautrix/imessage) `Relay` `Bridge` `FOSS` - A Matrix-iMessage puppeting bridge. Originally powered Beeper; bridges standard Mac Messages app databases into the federated Matrix protocol.
