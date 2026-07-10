@@ -51,7 +51,7 @@ Projects are additionally tagged by their architecture.
 
 ---
 
-## 💬 iMessage & APNs https://www.sunbirdapp.com/
+## 💬 iMessage & APNs
 - [🟢 BlueBubbles](https://github.com/BlueBubblesApp/bluebubbles-app) `Relay` `App` `FOSS` - Highly polished cross-platform client and server (Android, Windows, Web) using private macOS API hooks for features like typing indicators, tapbacks, and effects.
 - [🟢 OpenBubbles](https://github.com/OpenBubbles/openbubbles-app) `Relay` `DC` `App` `FOSS` - A cross-platform messaging ecosystem aimed at bringing Apple platform services to Android and Desktop (Relay required for registering phone number)
 - [🟡 Sunbird](https://www.sunbirdapp.com/) `Cloud` `App` - Brings iMessage to Android - similar to Beeper with imeessage-rustpush (you're probably better off with that route, it's more stable, has more features, and free)
